@@ -1,0 +1,11 @@
+(librepcb_library da597c40-7e4e-4b42-83e4-82366c83d1c4
+ (name "KuraiGatesElectronics")
+ (description "LOGIC GATES")
+ (keywords "and,or,xor,not")
+ (author "JORGE AML")
+ (version "0.1")
+ (created 2026-03-17T23:51:52Z)
+ (deprecated false)
+ (url "https://github.com/jorgeAML/kuraiGatesElectronics.git")
+ (manufacturer "")
+)

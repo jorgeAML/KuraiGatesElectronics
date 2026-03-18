@@ -1,0 +1,10 @@
+(librepcb_component_category ea5ce5cd-8296-4f30-a22f-9021812681dc
+ (name "Logic_gates")
+ (description "Basic logic gates")
+ (keywords "")
+ (author "JORGE AML")
+ (version "0.1")
+ (created 2026-03-18T01:25:02Z)
+ (deprecated false)
+ (parent 8e4af7b5-cbff-4409-9698-f2b545218075)
+)
